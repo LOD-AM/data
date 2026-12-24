@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below, and the original publications of the analyses (csv/publications.csv)."
+type: dataset
+title: "LOD-AM: Linked Open Data for Ancient Metallurgy. Chemical and lead isotope analyses of ancient metal objects"
+abstract: "6,894 chemical and 613 lead isotope analyses of 6,869 metal objects from 1,073 sites, dated before the Iron Age, compiled from 153 publications."
+authors:
+  - family-names: Fricke
+    given-names: Fabian
+    orcid: "https://orcid.org/0000-0003-3223-2079"
+repository: "https://github.com/LOD-AM/data"
+url: "https://lod-am.net/"
+license: CC-BY-4.0
+keywords:
+  - archaeometallurgy
+  - Linked Open Data
+  - Bronze Age
+  - Chalcolithic
+  - chemical composition
+  - lead isotope analysis
+  - copper alloys
+  - CIDOC CRM
+  - RDF

@@ -1,0 +1,9 @@
+{
+  "name": "lod-am-data",
+  "private": true,
+  "type": "module",
+  "description": "Builds the CSV tables and the citation metadata of the LOD-AM data releases",
+  "scripts": { "build": "node scripts/build.mjs", "check": "node scripts/build.mjs --check" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "n3": "^2.13.12" }
+}

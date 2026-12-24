@@ -1,0 +1,52 @@
+name: release
+
+# Once a day: fetches the merged data release from LOD-AM/website (public, so no key is needed), checks it,
+# builds the tables and publishes a GitHub release, which Zenodo archives. Nothing new: no release.
+# Sooner: Actions -> release -> Run workflow. GitHub pauses schedules after 60 days without activity
+# in the repository; then switch the workflow on again there.
+# First release: switch the repository on at Zenodo, then Actions -> release -> Run workflow.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 17 * * *"   # UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write   # the commit with the tables, the tag and the release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 7.0.1
+        with:
+          ref: main
+          fetch-depth: 0   # the tags and the last release, to see what changed
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # 7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 7.0.1
+        with:
+          repository: LOD-AM/website
+          ref: main          # only what the owner merged
+          path: .website
+          persist-credentials: false
+      - run: npm ci
+      - name: Release if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FIRST: ${{ github.event_name == 'workflow_dispatch' && '--first' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          scripts/fetch.sh .website
+          scripts/release.sh $FIRST
