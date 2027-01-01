@@ -6,12 +6,12 @@ lead isotope analyses of metal objects dated before the Iron Age, collected from
 <!-- numbers -->
 | | |
 |---|---|
-| Publications | 154 |
-| Chemical analyses | 7,419 |
-| Lead isotope analyses | 632 |
-| Analysed objects | 6,892 |
-| Sites | 1,072 |
-| RDF triples | 684,662 |
+| Publications | 274 |
+| Chemical analyses | 17,245 |
+| Lead isotope analyses | 1,423 |
+| Analysed objects | 15,407 |
+| Sites | 1,653 |
+| RDF triples | 1,472,451 |
 <!-- /numbers -->
 
 Every release is archived on Zenodo as a dataset with its own DOI. Cite the DOI of the version you used, and the

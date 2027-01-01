@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these data, please cite them as below, and the original publications of the analyses (csv/publications.csv)."
 type: dataset
 title: "LOD-AM: Linked Open Data for Ancient Metallurgy. Chemical and lead isotope analyses of ancient metal objects"
-abstract: "7,419 chemical and 632 lead isotope analyses of 6,892 metal objects from 1,072 sites, dated before the Iron Age, compiled from 154 publications."
+abstract: "17,245 chemical and 1,423 lead isotope analyses of 15,407 metal objects from 1,653 sites, dated before the Iron Age, compiled from 274 publications."
 authors:
   - family-names: Fricke
     given-names: Fabian

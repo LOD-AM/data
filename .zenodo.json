@@ -10,7 +10,7 @@
       "orcid": "0000-0003-3223-2079"
     }
   ],
-  "description": "<p>7,419 chemical and 632 lead isotope analyses of 6,892 metal objects from 1,072 sites, dated before the Iron Age, compiled from 154 publications. Values are given as reported in the publications; every analysis names its source, its object, the find context and the chronology used for the dating.</p><p>The data are provided as RDF (<code>published/</code>, one Turtle file per publication, CIDOC CRM 7.1.3 and extensions) and as CSV tables (<code>csv/</code>) with the same content in a simpler form. <code>README.md</code> explains the columns and the limits of the data. Records can be browsed and queried at <a href=\"https://lod-am.net\">lod-am.net</a>.</p><p>Please also cite the original publications of the analyses you use (<code>csv/publications.csv</code>).</p>",
+  "description": "<p>17,245 chemical and 1,423 lead isotope analyses of 15,407 metal objects from 1,653 sites, dated before the Iron Age, compiled from 274 publications. Values are given as reported in the publications; every analysis names its source, its object, the find context and the chronology used for the dating.</p><p>The data are provided as RDF (<code>published/</code>, one Turtle file per publication, CIDOC CRM 7.1.3 and extensions) and as CSV tables (<code>csv/</code>) with the same content in a simpler form. <code>README.md</code> explains the columns and the limits of the data. Records can be browsed and queried at <a href=\"https://lod-am.net\">lod-am.net</a>.</p><p>Please also cite the original publications of the analyses you use (<code>csv/publications.csv</code>).</p>",
   "keywords": [
     "archaeometallurgy",
     "Linked Open Data",
